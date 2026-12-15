@@ -1,6 +1,9 @@
 Valkei Administration System Installer
+
 GL.iNet GL-SFT1200 (Opal)
+
 This installer deploys the Valkei Administration System on another GL.iNet GL-SFT1200 router using the same supported hardware and network configuration.
+
 Target hardware: GL.iNet GL-SFT1200 Opal  
 Board identifier: `glinet,gl-sft1200`  
 OpenWrt target: `siflower/sf19a28-fullmask`  
