@@ -1,8 +1,8 @@
-Valkei Administration System Installer
+**Valkei Administration System Installer**
 
-GL.iNet GL-SFT1200 (Opal)
+**GL.iNet GL-SFT1200 (Opal)**
 
-This installer deploys the Valkei Administration System on another GL.iNet GL-SFT1200 router using the same supported hardware and network configuration.
+**This installer deploys the Valkei Administration System on another GL.iNet GL-SFT1200 router using the same supported hardware and network configuration.**
 
 Target hardware: GL.iNet GL-SFT1200 Opal  
 Board identifier: `glinet,gl-sft1200`  
@@ -10,6 +10,7 @@ OpenWrt target: `siflower/sf19a28-fullmask`
 Architecture: MIPS  
 Lua runtime: Lua 5.1  
 Captive portal: NoDogSplash 2.1.1 (retained; not upgraded)
+
 ---
 1. What the installer deploys
 The package installs the Valkei administration dashboard, voucher validation and redemption services, statistics collector, captive-portal splash page, database initialization scripts, and persistent device-blocking integration.
